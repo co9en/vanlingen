@@ -199,6 +199,17 @@ h3 {
   text-wrap: balance;
 }
 
+#services h3 {
+  font-size: 16px;
+  font-weight: 400;
+  color: #606060;
+  margin-bottom: 8px;
+}
+
+#services ul + h3 {
+  margin-top: 18px;
+}
+
 #languages h3 {
   display: flex;
   align-items: center;
@@ -446,7 +457,7 @@ li {
   text-decoration: underline;
 }
 
-#bookshelf {
+#media dialog {
   width: min(560px, 92vw);
   max-height: 85dvh;
   border: 0;
@@ -455,11 +466,11 @@ li {
   color: inherit;
 }
 
-#bookshelf::backdrop {
+#media dialog::backdrop {
   background: #0007;
 }
 
-#bookshelf form {
+#media dialog form {
   position: sticky;
   top: 0;
   display: flex;
@@ -470,28 +481,28 @@ li {
   border-bottom: 1px solid #ddd;
 }
 
-#bookshelf h2 {
+#media dialog h2 {
   margin: 0;
 }
 
-#bookshelf form button {
+#media dialog form button {
   font-size: 26px;
   width: 44px;
   height: 44px;
 }
 
-#bookshelf ul {
+#media dialog ul {
   display: block;
   padding: 4px 20px 12px;
 }
 
-#bookshelf li {
+#media dialog li {
   background: none;
   padding: 10px 0;
   border-radius: 0;
 }
 
-#bookshelf li + li {
+#media dialog li + li {
   border-top: 1px solid #eee;
 }
 
