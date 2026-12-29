@@ -532,6 +532,10 @@ footer a, .privacy a, .back {
   line-height: 1.6;
 }
 
+.privacy p + p {
+  margin-top: 0.75em;
+}
+
 .privacy a {
   text-decoration: underline;
 }
