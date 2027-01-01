@@ -367,6 +367,28 @@ li {
   }
 }
 
+.institution-logos {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* The TNO artwork starts 34% down its square image. */
+.institution-logos img[src$="/TNO.jpeg"] {
+  margin-top: -34%;
+}
+
+.research-activities {
+  display: block;
+  padding-left: 1.25em;
+  list-style: disc;
+}
+
+.research-activities li {
+  background: none;
+  padding: 0;
+}
+
 .institution {
   align-self: flex-start;
 }
